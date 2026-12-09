@@ -15,6 +15,7 @@ npx skills add cef-ai/skills
 | **cef-agent** | CEF vault agent anatomy: V8 isolate runtime, `ctx.*` API, event handling, cubby reads/writes, async-without-`setTimeout` patterns, `@cef-ai/agent-sdk` configuration |
 | **cef-client** | Browser companion: Cere wallet connect, Vault SDK init, publishing events to an agent, polling the agent's cubby for results |
 | **cef-widget** | Cere Sandbox widget folders: `window.WidgetSandbox` / `window.WidgetRuntime` contract, manifest shape, parent-bridged wallet signing, publish/archive flows |
+| **cere-runtime** | Run Cere agents in Dragon sandboxes or trigger deployed CEF workflows through Event Runtime |
 
 ## How It Works
 
