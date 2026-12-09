@@ -1,0 +1,8 @@
+{
+  "name": "cere-runtime-workflow",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cef-ai/vault-sdk": "5.12.0"
+  }
+}
